@@ -12,6 +12,10 @@
 
 一个面向中文个人创作者的本地优先语音工作台，整合兼容 OpenAI 接口的模型、火山引擎 TTS/ASR、角色预设，以及网页、macOS、Windows 三种使用方式。
 
+[![火光 AI 语音助手产品界面](assets/huoguang-voice-assistant.jpg)](https://voice.xiaosa.asia)
+
+真实产品界面：角色对话、语音参数调节与自定义播报。
+
 - 用户自行管理 API Key，对话和设置优先保存在本地环境
 - 提供测试、GitHub Actions 和跨平台安装包发布流程
 - 接受问题反馈、功能建议和聚焦的代码贡献
